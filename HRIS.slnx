@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/01_HRIS Project/">
+    <Project Path="../HRIS.Service/HRIS.Service.csproj" Id="2adbfb5f-a40a-46b0-a752-70c5a75a945c" />
+    <Project Path="HRIS.Controller.csproj" />
+  </Folder>
+  <Folder Name="/02_DTR Project/" />
+  <Folder Name="/03_Payroll Project/" />
+  <Folder Name="/HRIS.UI/">
+    <Project Path="../HRIS.UI/HRIS.UI.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="../Core.Data/Core.Data.csproj" Id="8fa31bdb-6c0e-47d2-b69c-d50a779792fb" />
+  <Project Path="../Core.Service/Core.Service.csproj" Id="e4d4f083-7acb-4165-9557-4b63b8e77eda" />
+  <Project Path="../Core.Utility/Core.Utility.csproj" Id="75e0c386-1a2a-4b65-b0fd-0d3b4c82d09d">
+    <BuildDependency Project="../Core.Data/Core.Data.csproj" />
+  </Project>
+</Solution>
